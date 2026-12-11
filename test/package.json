@@ -15,7 +15,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "^26.14.0",
+      "version": "^26.15.0",
       "onFail": "download"
     }
   },
@@ -30,7 +30,7 @@
     "typescript": "~6.0.3"
   },
   "dependencies": {
-    "next": "^16.5.0",
+    "next": "^16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5"
