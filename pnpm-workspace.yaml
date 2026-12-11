@@ -21,16 +21,13 @@ minimumReleaseAgeExclude:
 overrides:
   "minimatch@>=7 <11.0.1": ^11.0.4
   "glob@>=9 <14.0.2": ^14.0.3
+  # eslint-config-next's plugins haven't declared ESLint 10 support yet.
+  "eslint-plugin-import>eslint:peer": "10"
+  "eslint-plugin-jsx-a11y>eslint:peer": "10"
+  "eslint-plugin-react>eslint:peer": "10"
 
-# eslint-config-next's plugins haven't declared ESLint 10 support yet.
-peerDependencyRules:
-  allowedVersions:
-    "eslint-plugin-import>eslint": "10"
-    "eslint-plugin-jsx-a11y>eslint": "10"
-    "eslint-plugin-react>eslint": "10"
-
-auditConfig:
-  ignoreGhsas:
+audit:
+  ignore:
     # picomatch: no patched release exists, only reachable through glob patterns from tooling config
     - GHSA-fc5q-39xc-vjpf
 
